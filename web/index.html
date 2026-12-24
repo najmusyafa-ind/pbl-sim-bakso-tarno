@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="Sistem Informasi Manajemen Keuangan dan Penjualan UMKM Bakso Pak Tarno, Babakan, Purbalingga.">
+  <title>Bakso Pak Tarno — Sistem Informasi Manajemen UMKM</title>
+  <link rel="icon" type="image/png" href="./assets/logo-mangkok-ayam.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#mainSkipTarget" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- =========================================================
+       SURFACE 1: LANDING PAGE PEMBUKA (BERANDA PAK TARNO)
+       ========================================================= -->
+  <div class="landing-shell" id="landingShell">
+    <header class="lp-header" id="lpHeader">
+      <div class="lp-container lp-nav-row">
+        <a href="#beranda" class="lp-brand" translate="no">
+          <img
+            src="./assets/logo-mangkok-ayam.png"
+            alt="Logo Mangkok Ayam Jago Bakso Pak Tarno"
+            class="lp-brand-logo"
+            width="42"
+            height="42"
+            fetchpriority="high"
+          >
+          <span class="lp-brand-wordmark">
+            <span class="lp-brand-name">Bakso Pak Tarno</span>
+            <span class="lp-brand-sub">Babakan, Purbalingga</span>
+          </span>
+        </a>
+
+        <nav class="lp-nav" id="lpNav" aria-label="Navigasi beranda">
+          <span class="lp-nav-indicator" id="lpNavIndicator" aria-hidden="true"></span>
+          <a href="#beranda" class="lp-nav-link is-active" data-lp-link="beranda">Beranda</a>
+          <a href="#keunggulan" class="lp-nav-link" data-lp-link="keunggulan">Keunggulan</a>
+          <a href="#cara-pakai" class="lp-nav-link" data-lp-link="cara-pakai">Cara Pakai</a>
+          <a href="#dashboard" class="lp-nav-link" data-lp-link="dashboard">Sistem Kasir</a>
+        </nav>
+
+        <div class="lp-nav-actions">
+          <a href="#dashboard" class="btn btn-primary btn-sm lp-enter-btn">
+            <span>Buka Kasir</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="lp-menu-toggle"
+            id="lpMenuToggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="lpMobileDrawer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lp-mobile-drawer" id="lpMobileDrawer" hidden>
+        <div class="lp-container lp-mobile-links">
+          <a href="#beranda" class="lp-mobile-link">Beranda</a>
+          <a href="#keunggulan" class="lp-mobile-link">Keunggulan</a>
+          <a href="#cara-pakai" class="lp-mobile-link">Cara Pakai</a>
+          <a href="#dashboard" class="btn btn-primary btn-full">Buka Sistem Kasir</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainSkipTarget">
+      <!-- Hero Split-Screen (Pure White Canvas, Suasana Developer Rhythm) -->
+      <section class="lp-hero" id="beranda">
+        <div class="lp-container lp-hero-grid">
+          <div class="lp-hero-copy">
+            <p class="lp-brand-lead reveal-hero" style="--d:0ms" translate="no">Bakso Pak Tarno</p>
+            <h1 class="lp-hero-title reveal-hero" style="--d:80ms">
+              Catatan Keuangan dan Penjualan Warung yang Rapi Setiap Hari
+            </h1>
+            <p class="lp-hero-desc reveal-hero" style="--d:160ms">
+              Sistem informasi manajemen untuk operasional Bakso Pak Tarno di Babakan, Purbalingga.
+              Catat menu terjual, belanja bahan baku, dan pantau selisih laba bersih dalam satu layar
+              yang langsung siap diisi secara mandiri.
+            </p>
+            <div class="lp-hero-cta reveal-hero" style="--d:240ms">
+              <a href="#dashboard" class="btn btn-primary btn-lg">
+                <span>Buka Sistem Kasir</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#cara-pakai" class="btn btn-outline btn-lg">Lihat Alur Kerja</a>
+            </div>
+            <div class="lp-hero-meta reveal-hero" style="--d:320ms">
+              <div class="lp-meta-item">
+                <span class="lp-meta-value tabular-nums">5 Modul</span>
+                <span class="lp-meta-label">Dashboard hingga Cek Histori</span>
+              </div>
+              <div class="lp-meta-item">
+                <span class="lp-meta-value">Mandiri</span>
+                <span class="lp-meta-label">Mulai bersih dari Rp 0</span>
+              </div>
+              <div class="lp-meta-item">
+                <span class="lp-meta-value">Siap Cetak</span>
+                <span class="lp-meta-label">Ekspor Excel (.xlsx) &amp; JSON</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lp-hero-art reveal-hero" style="--d:140ms" id="heroArtWrap">
+            <img
+              src="./assets/hero-bakso-tarno.png"
+              alt="Ilustrasi pemilik warung Bakso Pak Tarno memantau grafik keuangan dan mangkok bakso"
+              class="lp-hero-img"
+              id="heroArtImg"
+              width="792"
+              height="716"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Keunggulan (Clean Architectural 3-Column Hairline Layout, Zero Box Clutter) -->
+      <section class="lp-section lp-section-features" id="keunggulan">
+        <div class="lp-container">
+          <div class="lp-section-head reveal-scroll">
+            <h2 class="lp-section-title">Dirancang mengikuti ritme kerja warung bakso</h2>
+            <p class="lp-section-desc">
+              Setiap halaman mengerjakan satu tugas yang jelas agar Pak Tarno tidak perlu membuka banyak catatan terpisah.
+            </p>
+          </div>
+
+          <div class="lp-feature-grid">
+            <article class="lp-feature-col reveal-scroll" style="--d:0ms">
+              <div class="lp-feature-head">
+                <svg class="lp-feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19V5"></path>
+                  <path d="m5 12 7-7 7 7"></path>
+                  <path d="M4 21h16"></path>
+                </svg>
+                <h3>Pemasukkan Terhitung Otomatis</h3>
+              </div>
+              <p>
+                Pilih produk dan masukkan jumlah porsi terjual. Harga satuan terisi dari daftar menu dan total pemasukkan dijumlahkan seketika.
+              </p>
+            </article>
+
+            <article class="lp-feature-col reveal-scroll" style="--d:90ms">
+              <div class="lp-feature-head">
+                <svg class="lp-feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+                <h3>Selisih Laba dan Menu Terlaris</h3>
+              </div>
+              <p>
+                Dashboard menampilkan perbandingan arus kas harian, pos belanja terbesar, dan menu penyumbang omzet tertinggi untuk keputusan stok besok.
+              </p>
+            </article>
+
+            <article class="lp-feature-col reveal-scroll" style="--d:180ms">
+              <div class="lp-feature-head">
+                <svg class="lp-feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+                  <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+                  <path d="M9 12h6"></path>
+                  <path d="M9 16h6"></path>
+                </svg>
+                <h3>Histori Lengkap dan Aman</h3>
+              </div>
+              <p>
+                Periksa riwayat berdasarkan tanggal transaksi, nama produk, jumlah terjual, harga satuan, dan pengeluaran. Perubahan harga menu tidak mengubah catatan lama.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Alur 3 Langkah Interaktif (Whisper Rose-White Band) -->
+      <section class="lp-section lp-section-steps" id="cara-pakai">
+        <div class="lp-container">
+          <div class="lp-section-head reveal-scroll">
+            <h2 class="lp-section-title">Tiga langkah memulai pencatatan</h2>
+            <p class="lp-section-desc">
+              Pilih tiap langkah untuk melihat fungsi modul dan langsung membuka halaman terkait.
+            </p>
+          </div>
+
+          <div class="lp-walkthrough reveal-scroll">
+            <div class="lp-step-tabs" role="tablist" aria-label="Alur penggunaan sistem" id="lpStepTabs">
+              <button type="button" role="tab" class="lp-step-tab is-active" data-step="0" aria-selected="true">
+                <span class="lp-step-num tabular-nums">1</span>
+                <span class="lp-step-tab-text">
+                  <strong>Susun Daftar Produk</strong>
+                  <span>Masukkan nama menu bakso, mie, minuman, dan harga satuan.</span>
+                </span>
+              </button>
+              <button type="button" role="tab" class="lp-step-tab" data-step="1" aria-selected="false">
+                <span class="lp-step-num tabular-nums">2</span>
+                <span class="lp-step-tab-text">
+                  <strong>Catat Pemasukkan &amp; Pengeluaran</strong>
+                  <span>Input penjualan per transaksi serta belanja daging, bumbu, atau gas.</span>
+                </span>
+              </button>
+              <button type="button" role="tab" class="lp-step-tab" data-step="2" aria-selected="false">
+                <span class="lp-step-num tabular-nums">3</span>
+                <span class="lp-step-tab-text">
+                  <strong>Pantau Dashboard &amp; Cek Histori</strong>
+                  <span>Lihat grafik selisih keuntungan, cetak rekap, atau unduh Excel (.xlsx).</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="lp-step-stage" id="lpStepStage" aria-live="polite">
+              <div class="lp-stage-inner" id="lpStageInner">
+                <!-- Diisi dinamis sesuai data aktual perangkat oleh app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Burgundy Editorial Band -->
+      <section class="lp-section lp-section-closing">
+        <div class="lp-container">
+          <div class="lp-closing-band reveal-scroll">
+            <div class="lp-closing-copy">
+              <h2>Siap mulai pencatatan Bakso Pak Tarno hari ini?</h2>
+              <p>
+                Sistem dibuka dalam kondisi kosong agar Pak Tarno bisa langsung memasukkan daftar menu dan transaksi sebenarnya saat demo.
+              </p>
+            </div>
+            <div class="lp-closing-actions">
+              <a href="#dashboard" class="btn btn-inverse btn-lg">
+                <span>Masuk ke Dashboard</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-inverse-ghost btn-lg" id="landingTryDemoBtn">
+                Coba dengan Data Simulasi
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="lp-footer">
+      <div class="lp-container lp-footer-row">
+        <div class="lp-footer-brand">
+          <img src="./assets/logo-mangkok-ayam.png" alt="" width="28" height="28" loading="lazy">
+          <span><strong>Bakso Pak Tarno</strong> · Babakan, Purbalingga</span>
+        </div>
+        <p class="lp-footer-note">Sistem Informasi Manajemen UMKM · Prodi S1 Manajemen, Universitas Perwira Purbalingga</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       SURFACE 2: APLIKASI SIM 5 HALAMAN (OPERATE MODE)
+       ========================================================= -->
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar" aria-label="Navigasi aplikasi kasir">
+      <a href="#beranda" class="brand" translate="no" title="Kembali ke halaman beranda">
+        <img
+          src="./assets/logo-mangkok-ayam.png"
+          alt="Logo Mangkok Ayam Jago Bakso Pak Tarno"
+          class="brand-logo"
+          width="42"
+          height="42"
+        >
+        <div class="brand-text">
+          <span class="brand-name">Bakso Pak Tarno</span>
+          <span class="brand-loc">Babakan, Purbalingga</span>
+        </div>
+      </a>
+
+      <nav class="nav-list" id="desktopNav">
+        <a href="#dashboard" class="nav-link" data-page="dashboard">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="9" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="5" rx="1.5"></rect>
+            <rect x="14" y="12" width="7" height="9" rx="1.5"></rect>
+            <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+          </svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="#produk" class="nav-link" data-page="produk">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 11h16a8 8 0 0 1-16 0Z"></path>
+            <path d="M8 19h8"></path>
+            <path d="M9 7c0-1.1.9-2 2-2"></path>
+            <path d="M14 7c0-1.1.9-2 2-2"></path>
+          </svg>
+          <span>Produk</span>
+        </a>
+        <a href="#pemasukkan" class="nav-link" data-page="pemasukkan">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+            <path d="M4 21h16"></path>
+          </svg>
+          <span>Pemasukkan</span>
+        </a>
+        <a href="#pengeluaran" class="nav-link" data-page="pengeluaran">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m19 12-7 7-7-7"></path>
+            <path d="M4 3h16"></path>
+          </svg>
+          <span>Pengeluaran</span>
+        </a>
+        <a href="#transaksi" class="nav-link" data-page="transaksi">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            <path d="M9 12h6"></path>
+            <path d="M9 16h6"></path>
+          </svg>
+          <span>Cek Transaksi</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#beranda" class="btn btn-ghost btn-full sidebar-home-link">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+          <span>Halaman Beranda</span>
+        </a>
+        <button type="button" class="btn btn-secondary btn-full" id="openDataModalBtn">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"></path>
+            <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"></path>
+          </svg>
+          <span>Kelola Data</span>
+        </button>
+        <p class="sidebar-note">Data tersimpan mandiri di perangkat ini.</p>
+      </div>
+    </aside>
+
+    <!-- Mobile App Header -->
+    <header class="mobile-header">
+      <a href="#beranda" class="brand brand-compact" translate="no">
+        <img
+          src="./assets/logo-mangkok-ayam.png"
+          alt="Logo Bakso Pak Tarno"
+          class="brand-logo brand-logo-sm"
+          width="34"
+          height="34"
+        >
+        <div class="brand-text">
+          <span class="brand-name">Bakso Pak Tarno</span>
+          <span class="brand-loc">Babakan, Purbalingga</span>
+        </div>
+      </a>
+      <button type="button" class="btn btn-secondary btn-sm" id="mobileDataModalBtn">Kelola Data</button>
+    </header>
+
+    <main class="main-content" id="mainContent" tabindex="-1">
+      <!-- Halaman 1: Dashboard -->
+      <section class="page-view" id="page-dashboard" data-page="dashboard" hidden>
+        <div class="page-header">
+          <div>
+            <h1>Dashboard Keuangan</h1>
+            <p class="page-subtitle">Pantau pemasukkan, pengeluaran, dan selisih keuntungan Bakso Pak Tarno.</p>
+          </div>
+          <div class="period-tabs" role="group" aria-label="Filter periode dashboard" id="dashboardPeriodGroup">
+            <span class="sliding-pill" id="periodPill" aria-hidden="true"></span>
+            <button type="button" class="period-btn is-active" data-period="all">Semua</button>
+            <button type="button" class="period-btn" data-period="today">Hari Ini</button>
+            <button type="button" class="period-btn" data-period="7d">7 Hari</button>
+            <button type="button" class="period-btn" data-period="month">Bulan Ini</button>
+          </div>
+        </div>
+
+        <div class="quick-bar" aria-label="Aksi cepat">
+          <a href="#produk" class="btn btn-secondary btn-sm">Tambah Produk</a>
+          <a href="#pemasukkan" class="btn btn-primary btn-sm">Catat Pemasukkan</a>
+          <a href="#pengeluaran" class="btn btn-secondary btn-sm">Catat Pengeluaran</a>
+          <a href="#transaksi" class="btn btn-ghost btn-sm">Cek Histori Transaksi</a>
+        </div>
+
+        <div class="kpi-grid" aria-label="Ringkasan keuangan">
+          <article class="panel kpi-panel">
+            <div class="kpi-head">
+              <span class="kpi-label">Total Pemasukkan</span>
+              <span class="badge badge-income">Masuk</span>
+            </div>
+            <div class="kpi-value tabular-nums" id="kpiTotalIncome">Rp 0</div>
+            <p class="kpi-meta" id="kpiIncomeMeta">Belum ada transaksi penjualan</p>
+          </article>
+
+          <article class="panel kpi-panel">
+            <div class="kpi-head">
+              <span class="kpi-label">Total Pengeluaran</span>
+              <span class="badge badge-expense">Keluar</span>
+            </div>
+            <div class="kpi-value tabular-nums" id="kpiTotalExpense">Rp 0</div>
+            <p class="kpi-meta" id="kpiExpenseMeta">Belum ada catatan pengeluaran</p>
+          </article>
+
+          <article class="panel kpi-panel">
+            <div class="kpi-head">
+              <span class="kpi-label">Keuntungan / Selisih</span>
+              <span class="badge badge-neutral" id="kpiProfitBadge">Impas</span>
+            </div>
+            <div class="kpi-value tabular-nums" id="kpiNetProfit">Rp 0</div>
+            <p class="kpi-meta" id="kpiProfitMeta">Selisih pemasukkan dikurangi pengeluaran</p>
+          </article>
+        </div>
+
+        <div class="charts-grid">
+          <article class="panel chart-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Grafik Pemasukkan dan Pengeluaran</h2>
+                <p class="panel-desc">Perbandingan arus kas harian berdasarkan tanggal transaksi.</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-dot dot-income"></span>Pemasukkan</span>
+                <span class="legend-item"><span class="legend-dot dot-expense"></span>Pengeluaran</span>
+              </div>
+            </div>
+            <div class="chart-body" id="cashflowChartContainer"></div>
+          </article>
+
+          <article class="panel chart-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Penjualan per Produk</h2>
+                <p class="panel-desc">Kontribusi omzet dan porsi terjual tiap menu.</p>
+              </div>
+            </div>
+            <div class="chart-body" id="productChartContainer"></div>
+          </article>
+        </div>
+
+        <div class="bottom-grid">
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Ringkasan Transaksi Terbaru</h2>
+                <p class="panel-desc">Catatan pemasukkan dan pengeluaran paling baru.</p>
+              </div>
+              <a href="#transaksi" class="text-link">Lihat semua</a>
+            </div>
+            <div id="recentTransactionsContainer"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Catatan Keputusan Manajemen</h2>
+                <p class="panel-desc">Ringkasan otomatis untuk evaluasi stok dan biaya harian.</p>
+              </div>
+            </div>
+            <div id="decisionInsightsContainer"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Halaman 2: Produk -->
+      <section class="page-view" id="page-produk" data-page="produk" hidden>
+        <div class="page-header">
+          <div>
+            <h1>Daftar Produk</h1>
+            <p class="page-subtitle">Kelola menu Bakso Pak Tarno dan harga satuan untuk pencatatan pemasukkan.</p>
+          </div>
+          <span class="count-pill tabular-nums" id="productCountBadge">0 menu</span>
+        </div>
+
+        <div class="split-layout">
+          <article class="panel form-panel">
+            <h2 id="productFormTitle">Tambah Produk Baru</h2>
+            <p class="panel-desc" id="productFormDesc">Masukkan nama menu dan harga per porsi agar otomatis muncul di halaman pemasukkan.</p>
+
+            <form id="productForm" class="stack-form" autocomplete="off" novalidate>
+              <input type="hidden" id="productEditId" name="productEditId" value="">
+
+              <div class="field">
+                <label for="productName">Nama Produk</label>
+                <input type="text" id="productName" name="productName" maxlength="80" placeholder="Bakso Urat, Bakso Biasa, Es Teh…" required>
+              </div>
+
+              <div class="field">
+                <label for="productCategory">Kategori</label>
+                <select id="productCategory" name="productCategory">
+                  <option value="Bakso">Bakso</option>
+                  <option value="Mie & Pendamping">Mie &amp; Pendamping</option>
+                  <option value="Minuman">Minuman</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="productPrice">Harga Satuan (Rp)</label>
+                <input type="number" id="productPrice" name="productPrice" min="100" step="500" inputmode="numeric" placeholder="15000…" required>
+                <span class="field-hint tabular-nums" id="productPriceHint">Masukkan angka tanpa titik atau koma.</span>
+              </div>
+
+              <div class="field">
+                <label for="productActive">Status Ketersediaan</label>
+                <select id="productActive" name="productActive">
+                  <option value="true">Tersedia</option>
+                  <option value="false">Habis / Tidak Aktif</option>
+                </select>
+              </div>
+
+              <div class="form-error" id="productFormError" role="alert" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="productSubmitBtn">Simpan Produk</button>
+                <button type="button" class="btn btn-secondary" id="productCancelEditBtn" hidden>Batal Ubah</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel table-panel">
+            <div class="panel-header panel-header-wrap">
+              <div>
+                <h2>Menu Tersimpan</h2>
+                <p class="panel-desc">Mengubah harga di sini tidak mengubah nilai transaksi lama.</p>
+              </div>
+              <div class="search-wrap">
+                <input type="search" id="productSearchInput" name="productSearch" placeholder="Cari nama menu…" aria-label="Cari nama menu">
+              </div>
+            </div>
+            <div id="productTableContainer"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Halaman 3: Pemasukkan -->
+      <section class="page-view" id="page-pemasukkan" data-page="pemasukkan" hidden>
+        <div class="page-header">
+          <div>
+            <h1>Catat Pemasukkan</h1>
+            <p class="page-subtitle">Input penjualan produk harian untuk menghitung total pemasukkan secara otomatis.</p>
+          </div>
+          <div class="header-stat">
+            <span class="header-stat-label">Pemasukkan Hari Ini</span>
+            <strong class="header-stat-val tabular-nums text-income" id="todayIncomeTotal">Rp 0</strong>
+          </div>
+        </div>
+
+        <div class="split-layout">
+          <article class="panel form-panel">
+            <h2>Form Penjualan</h2>
+            <p class="panel-desc">Pilih produk dan jumlah porsi terjual; total pemasukkan dihitung otomatis.</p>
+
+            <div class="info-banner" id="noProductBanner" hidden>
+              <span>Daftar produk masih kosong. Anda dapat mengisi <a href="#produk" class="text-link">Halaman Produk</a> terlebih dulu atau ketik langsung di bawah.</span>
+            </div>
+
+            <form id="incomeForm" class="stack-form" autocomplete="off" novalidate>
+              <div class="field">
+                <label for="incomeDate">Tanggal Transaksi</label>
+                <input type="date" id="incomeDate" name="incomeDate" required>
+              </div>
+
+              <div class="field" id="incomeProductSelectField">
+                <label for="incomeProductSelect">Pilih Produk</label>
+                <select id="incomeProductSelect" name="incomeProductSelect"></select>
+              </div>
+
+              <div class="field" id="incomeManualNameField" hidden>
+                <label for="incomeManualName">Nama Produk</label>
+                <input type="text" id="incomeManualName" name="incomeManualName" maxlength="80" placeholder="Bakso Urat…">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="saveManualProductCheck" checked>
+                  <span>Simpan otomatis ke Daftar Produk</span>
+                </label>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="incomeUnitPrice">Harga Satuan (Rp)</label>
+                  <input type="number" id="incomeUnitPrice" name="incomeUnitPrice" min="100" step="500" inputmode="numeric" placeholder="15000…" required>
+                </div>
+
+                <div class="field">
+                  <label for="incomeQty">Jumlah Terjual</label>
+                  <div class="stepper">
+                    <button type="button" class="stepper-btn" id="qtyMinusBtn" aria-label="Kurangi jumlah">-</button>
+                    <input type="number" id="incomeQty" name="incomeQty" min="1" step="1" value="1" inputmode="numeric" required>
+                    <button type="button" class="stepper-btn" id="qtyPlusBtn" aria-label="Tambah jumlah">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="total-preview">
+                <span>Total Pemasukkan</span>
+                <strong class="tabular-nums" id="incomeTotalPreview">Rp 0</strong>
+              </div>
+
+              <div class="field">
+                <label for="incomeNote">Catatan (Opsional)</label>
+                <input type="text" id="incomeNote" name="incomeNote" maxlength="140" placeholder="Bungkus, pesanan rombongan…">
+              </div>
+
+              <div class="form-error" id="incomeFormError" role="alert" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">Simpan Pemasukkan</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel table-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Pemasukkan Terbaru</h2>
+                <p class="panel-desc">10 transaksi penjualan terakhir yang tercatat.</p>
+              </div>
+              <a href="#transaksi" class="text-link">Buka histori lengkap</a>
+            </div>
+            <div id="recentIncomeTableContainer"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Halaman 4: Pengeluaran -->
+      <section class="page-view" id="page-pengeluaran" data-page="pengeluaran" hidden>
+        <div class="page-header">
+          <div>
+            <h1>Catat Pengeluaran</h1>
+            <p class="page-subtitle">Catat belanja bahan baku daging, bumbu, gas, dan biaya operasional warung.</p>
+          </div>
+          <div class="header-stat">
+            <span class="header-stat-label">Pengeluaran Hari Ini</span>
+            <strong class="header-stat-val tabular-nums text-expense" id="todayExpenseTotal">Rp 0</strong>
+          </div>
+        </div>
+
+        <div class="split-layout">
+          <article class="panel form-panel">
+            <h2>Form Pengeluaran</h2>
+            <p class="panel-desc">Catatan pengeluaran dipakai untuk menghitung selisih keuntungan bersih di dashboard.</p>
+
+            <form id="expenseForm" class="stack-form" autocomplete="off" novalidate>
+              <div class="field">
+                <label for="expenseDate">Tanggal Pengeluaran</label>
+                <input type="date" id="expenseDate" name="expenseDate" required>
+              </div>
+
+              <div class="field">
+                <label for="expenseCategory">Kategori Biaya</label>
+                <select id="expenseCategory" name="expenseCategory">
+                  <option value="Bahan Baku Daging">Bahan Baku Daging</option>
+                  <option value="Tepung & Mie">Tepung &amp; Mie</option>
+                  <option value="Bumbu & Sayur">Bumbu &amp; Sayur</option>
+                  <option value="Gas & Listrik">Gas &amp; Listrik</option>
+                  <option value="Kemasan & Peralatan">Kemasan &amp; Peralatan</option>
+                  <option value="Operasional Lainnya">Operasional Lainnya</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="expenseDesc">Keterangan Pengeluaran</label>
+                <input type="text" id="expenseDesc" name="expenseDesc" maxlength="140" placeholder="Beli daging sapi 2 kg di Pasar Babakan…" required>
+              </div>
+
+              <div class="field">
+                <label for="expenseAmount">Nominal Pengeluaran (Rp)</label>
+                <input type="number" id="expenseAmount" name="expenseAmount" min="100" step="500" inputmode="numeric" placeholder="260000…" required>
+                <span class="field-hint tabular-nums" id="expenseAmountHint">Masukkan angka tanpa titik atau koma.</span>
+              </div>
+
+              <div class="form-error" id="expenseFormError" role="alert" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">Simpan Pengeluaran</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel table-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Pengeluaran Terbaru</h2>
+                <p class="panel-desc">10 catatan pengeluaran terakhir yang tersimpan.</p>
+              </div>
+              <a href="#transaksi" class="text-link">Buka histori lengkap</a>
+            </div>
+            <div id="recentExpenseTableContainer"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Halaman 5: Cek Transaksi -->
+      <section class="page-view" id="page-transaksi" data-page="transaksi" hidden>
+        <div class="page-header">
+          <div>
+            <h1>Cek Histori Transaksi</h1>
+            <p class="page-subtitle">Periksa detail pemasukkan per produk, data pengeluaran, dan rekap selisih keuntungan.</p>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="exportExcelBtn">Export Excel (.xlsx)</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="printReportBtn">Cetak Rekap</button>
+          </div>
+        </div>
+
+        <article class="panel filter-panel">
+          <div class="filter-grid">
+            <div class="field">
+              <label for="txSearch">Cari Produk / Keterangan</label>
+              <input type="search" id="txSearch" name="txSearch" placeholder="Bakso Urat, daging, gas…">
+            </div>
+            <div class="field">
+              <label for="txDateFrom">Dari Tanggal</label>
+              <input type="date" id="txDateFrom" name="txDateFrom">
+            </div>
+            <div class="field">
+              <label for="txDateTo">Sampai Tanggal</label>
+              <input type="date" id="txDateTo" name="txDateTo">
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="btn btn-secondary" id="resetTxFilterBtn">Reset Filter</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="summary-strip" aria-label="Ringkasan hasil filter">
+          <div class="summary-cell">
+            <span class="summary-label">Total Pemasukkan</span>
+            <strong class="tabular-nums text-income" id="filteredIncomeSum">Rp 0</strong>
+          </div>
+          <div class="summary-cell">
+            <span class="summary-label">Total Pengeluaran</span>
+            <strong class="tabular-nums text-expense" id="filteredExpenseSum">Rp 0</strong>
+          </div>
+          <div class="summary-cell">
+            <span class="summary-label">Keuntungan / Selisih</span>
+            <strong class="tabular-nums" id="filteredNetSum">Rp 0</strong>
+          </div>
+        </div>
+
+        <article class="panel table-panel">
+          <div class="tabs-bar" role="tablist" aria-label="Kategori histori transaksi" id="txTabsBar">
+            <span class="tab-underline" id="txTabUnderline" aria-hidden="true"></span>
+            <button type="button" role="tab" class="tab-btn is-active" data-tab="incomes" aria-selected="true">
+              Histori Pemasukkan <span class="tab-count tabular-nums" id="tabIncomeCount">0</span>
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-tab="expenses" aria-selected="false">
+              Data Pengeluaran <span class="tab-count tabular-nums" id="tabExpenseCount">0</span>
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-tab="all" aria-selected="false">
+              Semua Arus Kas <span class="tab-count tabular-nums" id="tabAllCount">0</span>
+            </button>
+          </div>
+
+          <div id="txTableContainer"></div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Mobile -->
+    <nav class="mobile-nav" aria-label="Navigasi seluler" id="mobileNav">
+      <a href="#dashboard" class="mobile-nav-link" data-page="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="9" rx="1.5"></rect>
+          <rect x="14" y="3" width="7" height="5" rx="1.5"></rect>
+          <rect x="14" y="12" width="7" height="9" rx="1.5"></rect>
+          <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+        </svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#produk" class="mobile-nav-link" data-page="produk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M4 11h16a8 8 0 0 1-16 0Z"></path>
+          <path d="M8 19h8"></path>
+        </svg>
+        <span>Produk</span>
+      </a>
+      <a href="#pemasukkan" class="mobile-nav-link" data-page="pemasukkan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 19V5"></path>
+          <path d="m5 12 7-7 7 7"></path>
+        </svg>
+        <span>Masuk</span>
+      </a>
+      <a href="#pengeluaran" class="mobile-nav-link" data-page="pengeluaran">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 5v14"></path>
+          <path d="m19 12-7 7-7-7"></path>
+        </svg>
+        <span>Keluar</span>
+      </a>
+      <a href="#transaksi" class="mobile-nav-link" data-page="transaksi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+          <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+        </svg>
+        <span>Histori</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Dialog Kelola Data -->
+  <dialog class="modal-dialog" id="dataModal" aria-labelledby="dataModalTitle">
+    <div class="modal-head">
+      <div>
+        <h2 id="dataModalTitle">Kelola Data Bakso Pak Tarno</h2>
+        <p class="panel-desc">Cadangkan data warung, pulihkan file backup, atau atur ulang untuk keperluan demo.</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeDataModalBtn" aria-label="Tutup dialog">&times;</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="data-action-row">
+        <div>
+          <strong>Backup &amp; Export Laporan</strong>
+          <p class="panel-desc">Simpan cadangan JSON untuk pindah data ke perangkat lain, atau unduh laporan Excel 3 sheet (.xlsx).</p>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary btn-sm" id="modalExportExcelBtn">Export Excel (.xlsx)</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="modalBackupJsonBtn">Unduh Backup JSON</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="modalExportCsvBtn">Unduh CSV</button>
+        </div>
+      </div>
+
+      <div class="data-action-row">
+        <div>
+          <strong>Pulihkan dari Backup JSON</strong>
+          <p class="panel-desc">Muat ulang file backup dari perangkat lain (menggantikan data aktif saat ini).</p>
+        </div>
+        <div>
+          <input type="file" id="restoreJsonInput" accept="application/json,.json" hidden>
+          <button type="button" class="btn btn-secondary btn-sm" id="modalRestoreJsonBtn">Pilih File JSON</button>
+        </div>
+      </div>
+
+      <div class="data-action-row">
+        <div>
+          <strong>Mode Simulasi Demo (Opsional)</strong>
+          <p class="panel-desc">Isi contoh transaksi 5 hari untuk melihat grafik sebelum dikosongkan kembali.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="modalLoadDemoBtn">Muat Data Contoh</button>
+      </div>
+
+      <div class="data-action-row data-action-danger">
+        <div>
+          <strong>Kosongkan Semua Data</strong>
+          <p class="panel-desc">Hapus seluruh produk, pemasukkan, dan pengeluaran agar kembali ke Rp 0.</p>
+        </div>
+        <button type="button" class="btn btn-danger btn-sm" id="modalClearAllBtn">Kosongkan Data</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="./js/storage.js"></script>
+  <script defer src="./js/excel.js"></script>
+  <script defer src="./js/charts.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>
